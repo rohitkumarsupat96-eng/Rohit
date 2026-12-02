@@ -1,0 +1,6 @@
+{
+  "name": "Sanatan Hindu Calendar 2027",
+  "description": "Comprehensive bilingual Hindi and English Hindu Panchang, Vrat, Ekadashi, Festival, and Muhurat Calendar app powered by Drik Ganita astronomical calculations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
